@@ -1111,7 +1111,7 @@ h3 {
 }
 
   
-/* Full original brand entrance, independent of page loading and navigation. */
+/* Immersive full-screen entrance using the original brand artwork. */
 .apv-intro { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   .apv-intro {
@@ -1121,31 +1121,60 @@ h3 {
     display: grid;
     place-items: center;
     overflow: hidden;
+    isolation: isolate;
     pointer-events: none;
-    background: radial-gradient(ellipse at center, #142e48 0%, #071a2d 58%, #04101f 100%);
-    animation: apv-intro-exit 1400ms ease-in-out both;
+    background: #071a2d;
+    animation: apv-intro-exit 1500ms ease-in-out both;
+  }
+  .apv-intro::before {
+    content: "";
+    position: absolute;
+    inset: -48px;
+    z-index: -1;
+    background: url("/assets/brand-abogados-puerto-varas.jpg") center 68% / cover no-repeat;
+    filter: blur(42px) brightness(.57);
+    transform: scale(1.08);
+  }
+  .apv-intro::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: radial-gradient(ellipse at center, transparent 38%, rgba(4,16,31,.20) 76%, rgba(4,16,31,.52) 100%);
   }
   .apv-intro__logo {
     display: block;
-    width: min(90vw, 80vh, 740px);
-    width: min(90vw, 80dvh, 740px);
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    translate: -50% -50%;
+    width: min(115vw, 116vh);
+    width: min(115vw, 116dvh);
+    max-width: none;
     height: auto;
     aspect-ratio: 1;
     object-fit: contain;
-    border-radius: 12px;
-    box-shadow: 0 24px 90px rgba(0, 0, 0, .26);
-    animation: apv-intro-mark 1400ms cubic-bezier(.2,.7,.2,1) both;
+    mask-image: linear-gradient(to right, transparent, #000 16%, #000 84%, transparent), linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
+    mask-composite: intersect;
+    animation: apv-intro-mark 1500ms cubic-bezier(.2,.7,.2,1) both;
+  }
+  @media (orientation: portrait) {
+    .apv-intro__logo { width: min(130vw, 116vh); width: min(130vw, 116dvh); }
   }
   body:focus-within .apv-intro { display: none; }
 }
 @keyframes apv-intro-exit {
-  0%, 64% { opacity: 1; visibility: visible; }
+  0%, 68% { opacity: 1; visibility: visible; }
   100% { opacity: 0; visibility: hidden; }
 }
 @keyframes apv-intro-mark {
-  0% { opacity: .15; transform: scale(.965); }
-  32%, 68% { opacity: 1; transform: scale(1); }
-  100% { opacity: 0; transform: scale(1.018); }
+  0% { opacity: .2; transform: scale(.975); }
+  30%, 68% { opacity: 1; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1.018); }
 }
 
 </style>
