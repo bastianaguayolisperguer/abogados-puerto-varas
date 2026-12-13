@@ -21,14 +21,14 @@ Estados utilizados: **Completado**, **Verificado**, **Pendiente externo** y **No
 | Datos estructurados | Implementar WebSite | Completado | `index.html` | Nodo en `@graph` |
 | Datos estructurados | Implementar LegalService, LocalBusiness y Organization | Completado | `index.html` | Una entidad con tipos múltiples |
 | Datos estructurados | Implementar Person | Completado | `index.html` | Cinco profesionales confirmados |
-| Datos estructurados | Asociar fotografías confirmadas a Person | Completado | `index.html` | Cuatro imágenes reales; Silvana se omite por falta de fuente |
+| Datos estructurados | Asociar fotografías confirmadas a Person | Completado | `index.html` | Cinco imágenes confirmadas en la rama de mantenimiento; pendiente QA visual de diciembre |
 | Datos estructurados | Implementar FAQPage | Completado | `index.html` | Coincide con FAQ visible |
 | Datos estructurados | Implementar BreadcrumbList | No aplica | — | No existe jerarquía de páginas en una landing de URL única |
 | Datos estructurados | Evitar datos no confirmados | Verificado | `index.html` | Sin email, horarios, precio, reseñas ni métricas |
 | Accesibilidad | Mantener un solo H1 | Verificado | `index.html` | H1 orientado a servicio y ubicación |
 | Accesibilidad | Revisar H2 y H3 | Verificado | `index.html` | Jerarquía coherente |
 | Accesibilidad | Revisar alt y títulos | Completado | `index.html` | Imagen principal e iframe descritos |
-| Accesibilidad | Agregar alt descriptivo a fotos del equipo | Completado | `index.html` | Cuatro fotografías disponibles descritas individualmente |
+| Accesibilidad | Agregar alt descriptivo a fotos del equipo | Completado | `index.html` | Cinco fotografías descritas individualmente en la rama de mantenimiento |
 | Accesibilidad | Asociar labels del formulario | Verificado | `index.html` | Todos los controles tienen label |
 | Accesibilidad | Mejorar menú móvil | Completado | `index.html` | Estado y nombre accesible actualizados |
 | Accesibilidad | Respetar movimiento reducido | Verificado | `index.html` | Media query conservada |
@@ -45,12 +45,12 @@ Estados utilizados: **Completado**, **Verificado**, **Pendiente externo** y **No
 | Infraestructura | Mantener favicon | Verificado | `index.html` | SVG embebido presente |
 | Infraestructura | Publicar mediante Cloudflare Pages | Pendiente externo | — | Se completa tras merge a `main` |
 | Enlaces | Verificar teléfonos y WhatsApp | Verificado | `index.html` | Formato internacional correcto |
-| Enlaces | Agregar LinkedIn confirmado | Completado | `index.html` | Javier y Silvana |
+| Enlaces | Agregar LinkedIn confirmado | Completado | `index.html` | Javier, Silvana y María José en la rama de mantenimiento |
 | Enlaces | Proteger pestañas nuevas | Completado | `index.html` | `noopener noreferrer` |
-| Equipo | Integrar fotografías reales disponibles | Completado | `index.html`, `assets/team/` | Javier, William, María José y Valentina |
-| Equipo | Obtener fotografía clara de Silvana | Pendiente externo | — | El DOCX fuente no contiene una imagen incrustada para ella |
-| QA | Revisar sección de equipo en escritorio y móvil | Verificado | `index.html` | Tarjetas, recortes, placeholder y enlaces revisados visualmente |
-| Próximos pasos externos | Verificar Google Search Console | Pendiente externo | — | Requiere cuenta autorizada |
-| Próximos pasos externos | Enviar sitemap | Pendiente externo | — | Después del despliegue |
-| Próximos pasos externos | Solicitar indexación | Pendiente externo | — | Después del despliegue |
-| Próximos pasos externos | Evaluar redirección `www` → raíz | Pendiente externo | — | Configuración en Cloudflare; canonical ya apunta a raíz |
+| Equipo | Integrar fotografías reales disponibles | Completado | `index.html`, `assets/team/` | Cinco fotografías incorporadas a la rama de mantenimiento |
+| Equipo | Incorporar fotografía de Silvana y renovar la de William | Completado | `assets/team/` | Fuentes entregadas por el cliente el 10 de diciembre; pendientes de QA visual y publicación |
+| QA | Revisar sección de equipo en escritorio y móvil | Verificado | `index.html` | QA histórico de octubre; repetir revisión visual para la versión de diciembre |
+| Próximos pasos externos | Verificar Google Search Console | Verificado | — | Propiedad verificada por DNS según confirmación del administrador en octubre |
+| Próximos pasos externos | Enviar sitemap | Completado | — | Envío inicial confirmado por el administrador en octubre; mantener disponible |
+| Próximos pasos externos | Solicitar indexación | Completado | — | Solicitud inicial confirmada en octubre; no implica garantía de indexación |
+| Próximos pasos externos | Revisar redirección `www` → raíz | Verificado | — | Configurada según revisión del administrador en octubre; repetir comprobación tras publicación |
