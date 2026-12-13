@@ -18,3 +18,12 @@ Actualizar lastmod con la fecha efectiva del despliegue (no anticipar una public
 ## Rollback
 
 Referencia anterior: `39a6a8dff61b0345aba6ec5d5ae8291ba246d40c`. Si el despliegue resulta defectuoso, revertir el merge mediante un PR o restaurar el despliegue previo de Cloudflare Pages y reconciliar main; no usar force push.
+
+## Revisión complementaria del PR #3
+
+- Commit revisado: `af22183b482b7f662e3dddd29a09e25c02b41d17`.
+- Cloudflare Pages: check de despliegue de preview completado con éxito para ese commit.
+- Las seis rutas de imagen HTML y las cinco imágenes Person de JSON-LD existen en el árbol de Git. `robots.txt` y `sitemap.xml` también existen.
+- El entorno de revisión no pudo acceder por red al preview. No se declara validación de navegador, consola, HTTP o producción.
+- Se sincroniza el checklist SEO operativo con los cambios de diciembre y las confirmaciones históricas de octubre. Los informes históricos quedan intactos.
+- Se conserva lastmod hasta determinar la fecha real de publicación.

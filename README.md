@@ -38,6 +38,7 @@ No existe un proceso de compilación. Cloudflare Pages publica los archivos est�
 │   ├── checklist-seo.md
 │   ├── informe-final-abogados-puerto-varas.md
 │   ├── informe-tecnico.md
+│   ├── mantenimiento-2026-12-10.md
 │   ├── mensaje-entrega-cliente.md
 │   └── resumen-ejecutivo-cliente.md
 ├── index.html
@@ -54,7 +55,7 @@ No existe un proceso de compilación. Cloudflare Pages publica los archivos est�
 4. Al integrar el Pull Request, la conexión existente entre GitHub y Cloudflare Pages inicia el despliegue automático.
 5. Cloudflare Pages publica la nueva versión en el dominio configurado.
 
-El dominio raíz y `www` respondieron correctamente por HTTPS durante la revisión del 6 de octubre de 2026. La publicación de esta actualización SEO se completa cuando el Pull Request se integra en `main` y finaliza el despliegue de Cloudflare Pages.
+El dominio raíz y `www` respondieron correctamente por HTTPS durante la revisión del 6 de octubre de 2026. Las mejoras SEO de octubre se integraron en los PR #1 y #2. El mantenimiento de diciembre se publica cuando su PR se integra en `main` y finaliza el despliegue de Cloudflare Pages.
 
 ## Cómo actualizar el sitio
 
@@ -87,11 +88,10 @@ La actualización solicitada el 10 de diciembre incorpora las fotografías confi
 ## Próximos pasos SEO
 
 - Crear o reclamar el Perfil de Empresa de Google con datos reales del estudio.
-- Verificar el dominio en Google Search Console.
-- Enviar `https://abogadospuertovaras.cl/sitemap.xml` y solicitar indexación.
+- Mantener la propiedad de dominio en Google Search Console y supervisar su estado; la verificación, envío inicial del sitemap y solicitud de indexación fueron confirmados por el administrador en octubre de 2026.
 - Obtener reseñas reales de clientes sin incentivos ni contenido fabricado.
 - Crear páginas internas por área legal en una segunda fase.
 - Publicar contenido jurídico útil y local, revisado profesionalmente.
-- Evaluar una redirección permanente de `www` al dominio raíz para consolidar una sola URL pública; el canonical ya declara el dominio raíz como preferido.
+- Verificar periódicamente la redirección permanente de `www` al dominio raíz, configurada durante la intervención anterior; el canonical declara el dominio raíz como preferido.
 
 La optimización técnica facilita el rastreo y la comprensión del sitio, pero no garantiza posiciones específicas en buscadores.
