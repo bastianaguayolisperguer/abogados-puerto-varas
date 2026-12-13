@@ -1111,7 +1111,7 @@ h3 {
 }
 
   
-/* Brief brand entrance, independent of page loading and navigation. */
+/* Full original brand entrance, independent of page loading and navigation. */
 .apv-intro { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   .apv-intro {
@@ -1120,32 +1120,32 @@ h3 {
     z-index: 900;
     display: grid;
     place-items: center;
+    overflow: hidden;
     pointer-events: none;
-    background: radial-gradient(ellipse at center, #123354 0%, #071a2d 52%, #04101f 100%);
-    animation: apv-intro-exit 880ms ease-in-out both;
+    background: radial-gradient(ellipse at center, #142e48 0%, #071a2d 58%, #04101f 100%);
+    animation: apv-intro-exit 1400ms ease-in-out both;
   }
-  .apv-intro__brand {
-    display: grid;
-    justify-items: center;
-    gap: 18px;
-    padding: 24px;
-    text-align: center;
-    color: #fff;
-    animation: apv-intro-mark 650ms cubic-bezier(.2,.7,.2,1) both;
+  .apv-intro__logo {
+    display: block;
+    width: min(90vw, 80vh, 740px);
+    width: min(90vw, 80dvh, 740px);
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 24px 90px rgba(0, 0, 0, .26);
+    animation: apv-intro-mark 1400ms cubic-bezier(.2,.7,.2,1) both;
   }
-  .apv-intro .brand__mark { width: 88px; height: 88px; }
-  .apv-intro .brand__mark svg { width: 46px; height: 46px; }
-  .apv-intro .brand__text strong { font-size: clamp(1.45rem, 5vw, 2rem); }
-  .apv-intro .brand__text small { font-size: .82rem; letter-spacing: .22em; margin-top: 7px; }
   body:focus-within .apv-intro { display: none; }
 }
 @keyframes apv-intro-exit {
-  0%, 58% { opacity: 1; visibility: visible; }
+  0%, 64% { opacity: 1; visibility: visible; }
   100% { opacity: 0; visibility: hidden; }
 }
 @keyframes apv-intro-mark {
-  0% { opacity: 0; transform: translateY(8px) scale(.96); }
-  55%, 100% { opacity: 1; transform: translateY(0) scale(1); }
+  0% { opacity: .15; transform: scale(.965); }
+  32%, 68% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.018); }
 }
 
 </style>
@@ -1289,26 +1289,9 @@ h3 {
 </head>
 <body>
   <div class="apv-intro" aria-hidden="true" inert>
-    <div class="apv-intro__brand">
-      <span class="brand__mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-  <g fill="currentColor">
-    <path d="M16 38h16l-8-11z"/>
-    <path d="M32 38h16l-8-11z"/>
-    <path d="M30 44h4v8h-4z"/>
-    <path d="M26 52h12v3H26z"/>
-  </g>
-  <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 12v32"/>
-    <path d="M18 20h28"/>
-    <path d="M24 20v7"/>
-    <path d="M40 20v7"/>
-    <path d="M24 27l-8 11m8-11l8 11"/>
-    <path d="M40 27l-8 11m8-11l8 11"/>
-  </g>
-</svg></span>
-      <span class="brand__text"><strong>Abogados</strong><small>Puerto Varas</small></span>
-    </div>
+    <img class="apv-intro__logo" src="/assets/brand-abogados-puerto-varas.jpg" alt="" width="1254" height="1254" fetchpriority="high" decoding="async" />
   </div>
+  
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <header class="site-header" id="top">
