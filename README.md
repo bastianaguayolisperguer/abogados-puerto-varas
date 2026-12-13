@@ -30,8 +30,10 @@ No existe un proceso de compilación. Cloudflare Pages publica los archivos est�
 │   └── team/
 │       ├── javier-mancilla-rojas.jpg
 │       ├── maria-jose-merino-santander.jpg
+│       ├── silvana-florencia-rosas-urra.jpg
 │       ├── valentina-vasquez-fuentes.jpg
-│       └── william-david-diaz-galvez.jpg
+│       ├── william-david-diaz-galvez.jpg (histórico)
+│       └── william-david-diaz-galvez-202612.jpg
 ├── docs/
 │   ├── checklist-seo.md
 │   ├── informe-final-abogados-puerto-varas.md
@@ -64,6 +66,10 @@ El dominio raíz y `www` respondieron correctamente por HTTPS durante la revisi�
 6. Validar HTML, JSON-LD, enlaces, accesibilidad básica y visualización responsive.
 7. Hacer commits claros y abrir un Pull Request.
 8. Revisar el despliegue de vista previa antes de integrar.
+
+## Mantenimiento de diciembre de 2026
+
+La actualización solicitada el 10 de diciembre incorpora las fotografías confirmadas de Silvana y William, el orden y cargo de María José, su LinkedIn y el teléfono secundario. El botón de facilidades de pago apunta a María José; los tres botones generales y el formulario conservan a Javier. La fotografía anterior de William se conserva como recurso histórico sin referencia en el HTML vigente. Ver `docs/mantenimiento-2026-12-10.md` para validaciones y rollback.
 
 ## Checklist de publicación
 
